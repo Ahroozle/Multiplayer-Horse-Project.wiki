@@ -9,7 +9,7 @@ This is kind of like a roadmap of sorts but I doubt it's going to be done to-the
     - [x] *Finished Main Area Generation Code!*
     - [ ] Implement SplineConnector and Corridor Creation Code
         - The SplineConnector is basically just a fancily-named corridor that is constructed along a spline. Due to the method of generation I'm following, corridors will have to be generated procedurally. I intend to research and implement a way to create corridors that allows me to link all of the rooms together in such a way that all rooms are reachable, although whether I should also aim for all intended openings to be accounted for or not is up in the air, as it may be easier and faster to just create a component that seals off an exit of a room if it's guaranteed to not get connected.
-            - **CURRENT STATUS** : Hasn't Begun, but is close to beginning.
+            - **CURRENT STATUS** : Underway.
     - [ ] Implement Area-Intertwining Code
         - One immediate drawback of the way the system works is that even though multiple areas can be created at a given time to speed the process along faster, each area is basically an isolated patch of land that doesn't seem to really correlate geographically with anywhere else. As a result, after the first step has sprinkled about an appropriate set of rooms, the second step sees the map adding in the means to traverse between the areas, whether by manipulating positions of rooms, adding extra rooms between areas, or both.
             - **CURRENT STATUS** : Hasn't Begun.
